@@ -1,4 +1,11 @@
 # classifier
+
+> The code moved to the folder
+> [`classifier/`](https://github.com/rails49/rails49/tree/main/classifier) of
+> `rails49/rails49`. This repository is archived. Its open issues were
+> transferred to `rails49/rails49`. Its tags and closed issues stay here. The
+> package `rails49-classifier` on PyPI is no longer maintained.
+
 Per-sensor track occupancy classifier for rails49: patch export, training, the rails49-classifier Python package, and the @rails49/classifier browser package
 
 The classifier sometimes reports a car that is not there, and sometimes misses one. It is not a safety interlock.
